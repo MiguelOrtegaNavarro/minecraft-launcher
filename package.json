@@ -1,0 +1,12 @@
+{
+  "name": "zvlauncher-repo",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n api,app -c cyan,yellow \"npm run dev --prefix api\" \"npm run dev --prefix launcher\"",
+    "dev:api": "npm run dev --prefix api",
+    "dev:app": "npm run dev --prefix launcher"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
